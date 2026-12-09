@@ -68,21 +68,21 @@
     "url": "https://app.dollarbox.dev/accounts/signup/",
     "icon": "https://icons.duckduckgo.com/ip3/app.dollarbox.dev.ico",
     "slug": "signup",
-    "status": "down",
-    "uptime": "99.97%",
-    "uptimeDay": "98.90%",
-    "uptimeWeek": "99.84%",
-    "uptimeMonth": "99.96%",
-    "uptimeYear": "99.97%",
-    "time": 617,
-    "timeDay": 1026,
-    "timeWeek": 702,
-    "timeMonth": 479,
-    "timeYear": 617,
+    "status": "up",
+    "uptime": "99.96%",
+    "uptimeDay": "97.93%",
+    "uptimeWeek": "99.70%",
+    "uptimeMonth": "99.93%",
+    "uptimeYear": "99.96%",
+    "time": 619,
+    "timeDay": 997,
+    "timeWeek": 728,
+    "timeMonth": 493,
+    "timeYear": 619,
     "dailyMinutesDown": {
       "2026-08-23": 32,
       "2026-10-01": 31,
-      "2026-12-09": 16
+      "2026-12-09": 30
     }
   }
 ]
