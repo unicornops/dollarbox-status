@@ -1,7 +1,7 @@
 url: https://app.dollarbox.dev/accounts/signup/
-status: up
-code: 200
-responseTime: 629
-lastUpdated: 2026-12-08T23:01:13.885Z
+status: down
+code: 500
+responseTime: 1422
+lastUpdated: 2026-12-09T17:50:26.364Z
 startTime: 2026-06-21T16:53:48.550Z
 generator: Upptime <https://github.com/upptime/upptime>
